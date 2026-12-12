@@ -1,0 +1,58 @@
+{
+  "evidence": [
+    {
+      "id": "run_a",
+      "split": "test",
+      "metric": "accuracy",
+      "unit": "fraction",
+      "numerator": 80,
+      "denominator": 100
+    },
+    {
+      "id": "run_b",
+      "split": "test",
+      "metric": "accuracy",
+      "unit": "fraction",
+      "numerator": 84,
+      "denominator": 100
+    }
+  ],
+  "contracts": [
+    {
+      "id": "c_pp",
+      "before": "run_a",
+      "after": "run_b",
+      "split": "test",
+      "metric": "accuracy",
+      "unit": "fraction",
+      "operation": "percentage_points",
+      "places": 2
+    },
+    {
+      "id": "c_rel",
+      "before": "run_a",
+      "after": "run_b",
+      "split": "test",
+      "metric": "accuracy",
+      "unit": "fraction",
+      "operation": "relative_percent",
+      "places": 2
+    }
+  ],
+  "claims": [
+    {
+      "contract": "c_pp",
+      "before": "run_a",
+      "after": "run_b",
+      "operation": "percentage_points",
+      "value": "5.00"
+    },
+    {
+      "contract": "c_rel",
+      "before": "run_a",
+      "after": "run_b",
+      "operation": "relative_percent",
+      "value": "5.00"
+    }
+  ]
+}

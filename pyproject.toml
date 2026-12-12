@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claim-arithmetic"
+version = "0.1.0"
+description = "Recalculate model comparison claims against approved evidence IDs, evaluation splits and units."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/DanieIL0/claim-arithmetic"
+
+[project.scripts]
+claim-arithmetic = "claim_arithmetic.__main__:main"
+
+[tool.setuptools]
+packages = ["claim_arithmetic"]
